@@ -6,4 +6,4 @@
 
 ### Student Name: Zizhang He
 
-This is my student portfolio website showcasing my DevOps journey and projects.
+This is my student portfolio website showcasing my DevOps journey and projects with the use of Kubernetes.
